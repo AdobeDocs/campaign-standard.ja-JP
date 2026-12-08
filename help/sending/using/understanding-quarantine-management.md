@@ -144,11 +144,11 @@ This menu lists quarantined elements for **Email**, **SMS** and **Push notificat
 
 また、アドレスの強制隔離を手動で解除することもできます。  強制隔離リストからアドレスを手動で削除するには、そのアドレスを強制隔離リストから削除するか、そのステータスを&#x200B;**[!UICONTROL Valid]**&#x200B;に変更します。
 
-* **[!UICONTROL Administration > Channels > Quarantines > Addresses]** リストからアドレスを選択し、**[!UICONTROL Delete element]**&#x200B;を選択します。
+* **[!UICONTROL Administration > Channels > Quarantines > Addresses]** リストのアドレスをSelectし、**[!UICONTROL Delete element]**&#x200B;を選択します。
 
   ![](assets/quarantine-delete-address.png)
 
-* アドレスを選択し、その&#x200B;**[!UICONTROL Status]**&#x200B;を&#x200B;**[!UICONTROL Valid]**&#x200B;に変更します。
+* Selectがアドレスを入力し、その&#x200B;**[!UICONTROL Status]**&#x200B;を&#x200B;**[!UICONTROL Valid]**&#x200B;に変更します。
 
   ![](assets/quarantine-valid-status.png)
 
@@ -187,7 +187,7 @@ Adobe Campaign は、エラーメッセージの選定時に割り当てられ�
 
 >[!NOTE]
 >
->Adobe Campaign の強制隔離では、大文字と小文字が区別されます。 後から再度ターゲットされることのないよう、メールアドレスは必ず小文字でインポートしてください。
+>Adobe Campaign の強制隔離では、大文字と小文字を区別します。 後から再度ターゲットされることのないよう、メールアドレスは必ず小文字でインポートしてください。
 
 隔離されたアドレスのリスト（[プラットフォーム全体の強制隔離されたアドレスの識別](#identifying-quarantined-addresses-for-the-entire-platform)を参照）の「**[!UICONTROL Error reason]**」フィールドは、選択したアドレスが強制隔離された理由を示します。
 

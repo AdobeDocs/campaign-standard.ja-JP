@@ -98,7 +98,7 @@ ht-degree: 38%
 
 1. 以前に設定した&#x200B;**[!UICONTROL Segmentation]** アクティビティの最初のアウトバウンドトランジションの後にある&#x200B;**[!UICONTROL Update data]** アクティビティを設定します。
 
-   * インバウンドトランジションには、既にデータベースに存在する受信者のみが含まれているため、**[!UICONTROL Update]**&#x200B;を&#x200B;**[!UICONTROL Operation type]**&#x200B;として選択します。
+   * インバウンドトランジションには既にデータベースに存在する受信者のみが含まれているため、Select **[!UICONTROL Update]**&#x200B;は&#x200B;**[!UICONTROL Operation type]**&#x200B;として扱われます。
    * 「**[!UICONTROL Identification]**」タブで「**[!UICONTROL Using reconciliation criteria]**」を選択し、「**[!UICONTROL Dimension to update]** - プロファイル （この場合）」と「**[!UICONTROL Reconciliation]**」アクティビティで作成されたリンクの間のキーを定義します。 この例では、**CRM ID** カスタムフィールドが使用されています。
 
      ![](assets/import_template_example6.png)
@@ -124,7 +124,7 @@ ht-degree: 38%
 
 1. 以前に設定した&#x200B;**[!UICONTROL Deduplication]** アクティビティの後にある&#x200B;**[!UICONTROL Update data]** アクティビティを設定します。
 
-   * インバウンドトランジションには、データベースに存在しないプロファイルのみが含まれているため、**[!UICONTROL Insert only]**&#x200B;を&#x200B;**[!UICONTROL Operation type]**&#x200B;として選択します。
+   * インバウンドトランジションにはデータベースに存在しないプロファイルのみが含まれているため、Select **[!UICONTROL Insert only]**&#x200B;は&#x200B;**[!UICONTROL Operation type]**&#x200B;として扱われます。
    * 「**[!UICONTROL Identification]**」タブで「**[!UICONTROL Using reconciliation criteria]**」を選択し、「**[!UICONTROL Dimension to update]** - プロファイル （この場合）」と「**[!UICONTROL Reconciliation]**」アクティビティで作成されたリンクの間のキーを定義します。 この例では、**CRM ID** カスタムフィールドが使用されています。
 
      ![](assets/import_template_example6.png)
